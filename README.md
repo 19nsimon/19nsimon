@@ -12,10 +12,10 @@ scheduled agents that triage email, propose tasks, and build overnight under a c
 autonomy policy. Zero-dependency Node server, markdown you own, agents on a flat subscription.
 
 **[Nate's Natty](https://natesnatty.com)** - my cold-process soap company. I make every bar by
-hand and run the brand end to end: product, packaging, the Shopify site, and wholesale accounts.
+hand and run the brand end to end: product, packaging, the Shopify site (custom HTML and CSS using Claude Code), and wholesale accounts. If you like smooth, healthy skin for a fair price, check it out. Code UMASS10 for 10% off :)
 
-**[Nate & Sebs](https://19nsimon.github.io/nateseb-site/)** - a travel site my brother and I
-built from our backpacking trip through Southeast Asia.
+**[Nate & Sebs](https://19nsimon.github.io/nateseb-site/)** - a travel site I
+built from my study abroad in Thailand and backpacking through Southeast Asia. The site outlines mine and my friend, Sebastian's, travels and points users to our YouTube chanel where we post podcasts and creative projects. Check it out!
 
 ## How I work
 
