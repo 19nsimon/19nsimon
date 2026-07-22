@@ -24,3 +24,4 @@ That means writing tight briefs, keeping agents on rails, and never calling some
 until I've watched it work. GrindStone is that workflow turned into a product.
 
 Reach me: 19nsimon@gmail.com
+
